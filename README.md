@@ -12,9 +12,9 @@ An audit found that labels and features had been misaligned in the original lear
 
 ![Policy performance across measurement budgets](figures/phase2/budget_curves_development.png)
 
-The figure combines all 22 development proteins, including the historical twelve. The budget-40 values above refer to the ten newly selected development proteins.
+The figure shows three representative policies on the ten newly selected development proteins, matching the budget-40 values above. Runs are averaged within each protein before the protein means are combined. The [selection summary table](results/phase2/development_summary.csv) contains all tested policies.
 
-The [probe diagnostic figure](figures/phase2/trust_score_validity_development.png) combines all 22 development proteins. The [selection summary table](results/phase2/development_summary.csv) and [probe summary table](results/phase2/trust_validity_summary.csv) include the ten-protein results reported above.
+The [probe diagnostic figure](figures/phase2/trust_score_validity_development.png) combines all 22 development proteins. The [probe summary table](results/phase2/trust_validity_summary.csv) includes the ten-protein results reported above.
 
 ## SELECTFIT
 
@@ -40,3 +40,5 @@ python -m pytest -ra
 The summary tables record the measured-data and simulation results. The assays came from [ProteinGym v1.3](https://zenodo.org/records/15293562), and the frozen protein model is [ESM-2](https://github.com/Biohub/esm-archive). Raw assay downloads and model weights are obtained from those sources. To run the model-weight code, install the optional `plm` dependencies with `python -m pip install -e ".[plm]"`.
 
 The tests check the core implementation on synthetic data. The result tables provide the study-level comparisons, including the corrected Phase II analysis and SELECTFIT operating characteristics.
+
+To regenerate the variant-selection figure from the included summary table, install the optional plotting dependency with `python -m pip install -e ".[plot]"`, then run `python scripts/plot_variant_selection.py`.

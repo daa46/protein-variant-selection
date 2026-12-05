@@ -24,7 +24,7 @@ Across 27 core simulation settings, fixed-horizon independent confirmation attai
 
 ![Coverage and interval width in SELECTFIT simulations](figures/selectfit/coverage_width_tradeoff.png)
 
-The figure summarizes median coverage and interval width across the core settings. The [SELECTFIT simulation table](results/selectfit/simulation_results.csv) gives the results by setting and method.
+The figure compares coverage across 27 settings spanning three signal patterns, three candidate-pool sizes, and Gaussian, heteroscedastic, or shared-batch errors. Dots show the median, lines show the range, and the right column shows median interval width. The [SELECTFIT simulation table](results/selectfit/simulation_results.csv) gives each result by setting and method.
 
 ## Code and data
 
@@ -42,3 +42,5 @@ The summary tables record the measured-data and simulation results. The assays c
 The tests check the core implementation on synthetic data. The result tables provide the study-level comparisons, including the corrected Phase II analysis and SELECTFIT operating characteristics.
 
 To regenerate the variant-selection figure from the included summary table, install the optional plotting dependency with `python -m pip install -e ".[plot]"`, then run `python scripts/plot_variant_selection.py`.
+
+The same plotting dependency can regenerate the SELECTFIT figure with `python scripts/plot_selectfit.py`.
